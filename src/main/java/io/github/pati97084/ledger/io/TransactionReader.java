@@ -37,7 +37,7 @@ public final class TransactionReader {
             DateTimeFormatter.ofPattern("M/d/uuuu"),
             DateTimeFormatter.ofPattern("M/d/uu"));
 
-    private static final String BYTE_ORDER_MARK = "﻿";
+    private static final String BYTE_ORDER_MARK = String.valueOf((char) 0xFEFF);
 
     private final CsvParser parser;
     private final List<DateTimeFormatter> dateFormats;

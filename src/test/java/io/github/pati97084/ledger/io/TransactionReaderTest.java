@@ -75,7 +75,7 @@ class TransactionReaderTest {
 
     @Test
     void ignoresByteOrderMarkAndHeaderCase() throws IOException {
-        ImportResult result = read("﻿DATE,MEMO,AMOUNT\n2026-11-09,Netflix,-15.49\n");
+        ImportResult result = read((char) 0xFEFF + "DATE,MEMO,AMOUNT\n2026-11-09,Netflix,-15.49\n");
 
         assertEquals(1, result.transactions().size());
         assertEquals("Netflix", result.transactions().get(0).description());
