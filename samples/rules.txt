@@ -1,0 +1,18 @@
+# Categorization rules for ledger-cli.
+#
+#   Category = matcher, matcher, /regular expression/
+#
+# Plain matchers are case-insensitive keywords; matchers wrapped in slashes are
+# case-insensitive regular expressions. The first matching rule wins, so put
+# more specific rules above general ones.
+
+Income        = payroll, direct dep, /refund/
+Housing       = rent, mortgage
+Utilities     = pg&e, comcast, xfinity, water dist
+Groceries     = trader joe, safeway, whole foods, costco
+Dining        = chipotle, /door ?dash|uber ?eats|grubhub/
+Coffee        = starbucks, peet's, blue bottle
+Transport     = shell oil, chevron, /uber trip|lyft/
+Subscriptions = netflix, spotify, city gym
+Shopping      = amazon, target
+Transfers     = /zelle|venmo/
